@@ -4,7 +4,7 @@
 
 Provide file `mysql-phpmyadmin.yml`:
 
-```
+```yaml
 version: '3.2'
 
 services:
